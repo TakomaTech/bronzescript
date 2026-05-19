@@ -1,0 +1,10 @@
+[project]
+name = "bronzescript"
+version = "0.1.0"
+description = "BronzeScript interpreter and runtime"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+bronzescript = "bronzescript.__main__:main"

@@ -38,3 +38,22 @@ printmsg.random.rand > (random)
 BronzeScript will have more examples in the future! I am still working on it and looking for ways to make it public.
 
 It would be used for multiple projects in the future too.
+
+Getting started
+================
+
+BronzeScript now includes a Python-based interpreter. To run a `.brnz` example:
+
+```bash
+python -m bronzescript examples/printvarnumber.brnz
+```
+
+Supported features in this initial implementation:
+
+- `printmsg > (...)` for printing values
+- `local` variable declarations and regular assignment
+- string literals and number literals
+- list literals with `["item1", "item2"]`
+- `printmsg.random.rand > (...)` to print a random list element
+
+More language features will be added over time.
