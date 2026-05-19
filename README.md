@@ -1,4 +1,4 @@
-![BronzeScript logo](logos/BronzeScript Logo Fine.png)
+![BronzeScript logo](logos/bscriptlogo2.png)
 
 BronzeScript (BScript, .brnz) is a multi-paradigm general purpose object oriented programming language which could be used for **ANYTHING.**
 
