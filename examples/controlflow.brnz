@@ -1,0 +1,12 @@
+local count = 0
+
+while count < 3 -> (
+    if count == 0 -> (
+        printmsg > ("count is zero")
+    )
+    else -> (
+        printmsg > ("count is"; count)
+    )
+
+    count = count + 1
+)

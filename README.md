@@ -54,6 +54,26 @@ Supported features in this initial implementation:
 - `local` variable declarations and regular assignment
 - string literals and number literals
 - list literals with `["item1", "item2"]`
+- arithmetic: `+`, `-`, `*`, `/`, `%`
+- boolean expressions: `==`, `!=`, `<`, `<=`, `>`, `>=`, `and`, `or`, `not`
+- `if` / `else` control flow with `if condition -> (...)` and `else -> (...)`
+- `while` loops with `while condition -> (...)`
 - `printmsg.random.rand > (...)` to print a random list element
+
+Example control flow:
+```
+local count = 0
+
+while count < 3 > (
+    if count == 0 > (
+        printmsg > ("count is zero")
+    )
+    else > (
+        printmsg > ("count is"; count)
+    )
+
+    count = count + 1
+)
+```
 
 More language features will be added over time.
