@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BronzeScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <h1>BronzeScript playground</h1>
+      <p>Write BronzeScript code in the browser and run <code>.brnz</code> scripts</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="section-header">
+        <h2>Editor</h2>
+        <div class="controls">
+          <select id="examples">
+            <option value="">Load example...</option>
+            <option value="printvarnumber">Print variables</option>
+            <option value="printlargemsg">Large message</option>
+            <option value="controlflow">Control flow</option>
+          </select>
+          <button id="load-file">Load .brnz</button>
+          <button id="run">Run</button>
+        </div>
+      </div>
+      <textarea id="code" spellcheck="false"></textarea>
+      <input type="file" id="fileLoader" accept=".brnz" hidden>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <h2>Output</h2>
+      </div>
+      <pre id="output">Loading BronzeScript runtime...</pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>Powered by Pyodide and BronzeScript.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.26.0/full/pyodide.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
