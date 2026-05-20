@@ -77,3 +77,8 @@ while count < 3 > (
 ```
 
 More language features will be added over time.
+
+GitHub Pages demo
+=================
+
+A browser-based BronzeScript playground is available in `docs/index.html`. It uses Pyodide to run `.brnz` scripts directly in the browser and is ready for GitHub Pages hosting from the `docs/` folder. The playground can also load local `.brnz` files via the `Load .brnz` button.
